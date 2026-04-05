@@ -1,0 +1,17 @@
+<Solution>
+  <Folder Name="/Application/">
+    <Project Path="Application/TaskFlow.Application.csproj" />
+  </Folder>
+  <Folder Name="/Domain/">
+    <Project Path="Domain/TaskFlow.Domain.csproj" />
+  </Folder>
+  <Folder Name="/Infrastructure/">
+    <Project Path="Infrastructure/TaskFlow.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/Presentation/">
+    <Project Path="Presentation/TaskFlow.Presentation.csproj" />
+  </Folder>
+  <Folder Name="/Tests/">
+    <Project Path="Tests/TaskFlow.Tests.csproj" />
+  </Folder>
+</Solution>
