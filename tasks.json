@@ -1,0 +1,42 @@
+[
+  {
+    "Id": 1,
+    "Title": "My first task",
+    "Description": null,
+    "Status": "Done",
+    "Priority": "High",
+    "CreatedAt": "2026-04-06T09:26:08.9334697Z",
+    "DueDate": null,
+    "IsOverDue": false
+  },
+  {
+    "Id": 2,
+    "Title": "Fix errors",
+    "Description": null,
+    "Status": "Todo",
+    "Priority": "High",
+    "CreatedAt": "2026-04-06T09:28:53.1822404Z",
+    "DueDate": "2027-01-01T00:00:00",
+    "IsOverDue": false
+  },
+  {
+    "Id": 3,
+    "Title": "Fix errors",
+    "Description": null,
+    "Status": "Todo",
+    "Priority": "Medium",
+    "CreatedAt": "2026-04-06T09:29:02.2951226Z",
+    "DueDate": null,
+    "IsOverDue": false
+  },
+  {
+    "Id": 4,
+    "Title": "Go take shower",
+    "Description": null,
+    "Status": "Todo",
+    "Priority": "Low",
+    "CreatedAt": "2026-04-06T09:29:22.170292Z",
+    "DueDate": null,
+    "IsOverDue": false
+  }
+]
